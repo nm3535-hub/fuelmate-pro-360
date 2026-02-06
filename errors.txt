@@ -1,0 +1,151 @@
+Analyzing fuelmate_pro_360...
+
+  error - lib\core\database\database_helper.dart:362:5 - Constructors can't have a return type. Try removing the return type. - constructor_with_return_type
+  error - lib\core\database\database_helper.dart:362:11 - The name of a constructor must match the name of the enclosing class. - invalid_constructor_name
+  error - lib\core\database\database_helper.dart:362:22 - Expected an identifier. - missing_identifier
+  error - lib\core\database\database_helper.dart:374:5 - Constructors can't have a return type. Try removing the return type. - constructor_with_return_type
+  error - lib\core\database\database_helper.dart:374:11 - The name of a constructor must match the name of the enclosing class. - invalid_constructor_name
+  error - lib\core\database\database_helper.dart:374:22 - Expected an identifier. - missing_identifier
+  error - lib\core\database\database_helper.dart:387:5 - Constructors can't have a return type. Try removing the return type. - constructor_with_return_type
+  error - lib\core\database\database_helper.dart:387:11 - The name of a constructor must match the name of the enclosing class. - invalid_constructor_name
+  error - lib\core\database\database_helper.dart:387:22 - Expected an identifier. - missing_identifier
+  error - lib\core\database\database_helper.dart:403:5 - Constructors can't have a return type. Try removing the return type. - constructor_with_return_type
+  error - lib\core\database\database_helper.dart:403:11 - The name of a constructor must match the name of the enclosing class. - invalid_constructor_name
+  error - lib\core\database\database_helper.dart:403:22 - Expected an identifier. - missing_identifier
+  error - lib\core\database\database_helper.dart:424:5 - Constructors can't have a return type. Try removing the return type. - constructor_with_return_type
+  error - lib\core\database\database_helper.dart:424:11 - The name of a constructor must match the name of the enclosing class. - invalid_constructor_name
+  error - lib\core\database\database_helper.dart:424:22 - Expected an identifier. - missing_identifier
+  error - lib\core\database\database_helper.dart:440:5 - Constructors can't have a return type. Try removing the return type. - constructor_with_return_type
+  error - lib\core\database\database_helper.dart:440:11 - The name of a constructor must match the name of the enclosing class. - invalid_constructor_name
+  error - lib\core\database\database_helper.dart:440:22 - Expected an identifier. - missing_identifier
+  error - lib\core\database\database_helper.dart:457:5 - Constructors can't have a return type. Try removing the return type. - constructor_with_return_type
+  error - lib\core\database\database_helper.dart:457:11 - The name of a constructor must match the name of the enclosing class. - invalid_constructor_name
+  error - lib\core\database\database_helper.dart:457:22 - Expected an identifier. - missing_identifier
+  error - lib\core\database\database_helper.dart:471:5 - Constructors can't have a return type. Try removing the return type. - constructor_with_return_type
+  error - lib\core\database\database_helper.dart:471:11 - The name of a constructor must match the name of the enclosing class. - invalid_constructor_name
+  error - lib\core\database\database_helper.dart:471:22 - Expected an identifier. - missing_identifier
+  error - lib\core\database\database_helper.dart:489:5 - Constructors can't have a return type. Try removing the return type. - constructor_with_return_type
+  error - lib\core\database\database_helper.dart:489:11 - The name of a constructor must match the name of the enclosing class. - invalid_constructor_name
+  error - lib\core\database\database_helper.dart:489:22 - Expected an identifier. - missing_identifier
+  error - lib\core\database\database_helper.dart:502:5 - Constructors can't have a return type. Try removing the return type. - constructor_with_return_type
+  error - lib\core\database\database_helper.dart:502:11 - The name of a constructor must match the name of the enclosing class. - invalid_constructor_name
+  error - lib\core\database\database_helper.dart:502:22 - Expected an identifier. - missing_identifier
+  error - lib\core\database\database_helper.dart:518:5 - Constructors can't have a return type. Try removing the return type. - constructor_with_return_type
+  error - lib\core\database\database_helper.dart:518:11 - The name of a constructor must match the name of the enclosing class. - invalid_constructor_name
+  error - lib\core\database\database_helper.dart:518:22 - Expected an identifier. - missing_identifier
+  error - lib\core\database\database_helper.dart:532:5 - Constructors can't have a return type. Try removing the return type. - constructor_with_return_type
+  error - lib\core\database\database_helper.dart:532:11 - The name of a constructor must match the name of the enclosing class. - invalid_constructor_name
+  error - lib\core\database\database_helper.dart:532:22 - Expected an identifier. - missing_identifier
+  error - lib\core\database\database_helper.dart:554:5 - Constructors can't have a return type. Try removing the return type. - constructor_with_return_type
+  error - lib\core\database\database_helper.dart:554:11 - The name of a constructor must match the name of the enclosing class. - invalid_constructor_name
+  error - lib\core\database\database_helper.dart:554:21 - Expected an identifier. - missing_identifier
+  error - lib\core\database\database_helper.dart:555:7 - Expected an identifier. - missing_identifier
+  error - lib\core\database\database_helper.dart:555:16 - Using a colon as the separator before a default value is no longer supported. Try replacing the colon with an equal sign. - obsolete_colon_for_default_value
+  error - lib\core\database\database_helper.dart:556:7 - Expected an identifier. - missing_identifier
+  error - lib\core\database\database_helper.dart:556:19 - Using a colon as the separator before a default value is no longer supported. Try replacing the colon with an equal sign. - obsolete_colon_for_default_value
+  error - lib\core\database\database_helper.dart:556:21 - Methods can't be invoked in constant expressions. - const_eval_method_invocation
+  error - lib\core\database\database_helper.dart:560:5 - Constructors can't have a return type. Try removing the return type. - constructor_with_return_type
+  error - lib\core\database\database_helper.dart:560:11 - The name of a constructor must match the name of the enclosing class. - invalid_constructor_name
+  error - lib\core\database\database_helper.dart:560:22 - Expected an identifier. - missing_identifier
+  error - lib\core\database\database_helper.dart:573:5 - Constructors can't have a return type. Try removing the return type. - constructor_with_return_type
+  error - lib\core\database\database_helper.dart:573:11 - The name of a constructor must match the name of the enclosing class. - invalid_constructor_name
+  error - lib\core\database\database_helper.dart:573:22 - Expected an identifier. - missing_identifier
+  error - lib\core\database\database_helper.dart:584:5 - Constructors can't have a return type. Try removing the return type. - constructor_with_return_type
+  error - lib\core\database\database_helper.dart:584:11 - The name of a constructor must match the name of the enclosing class. - invalid_constructor_name
+  error - lib\core\database\database_helper.dart:584:22 - Expected an identifier. - missing_identifier
+  error - lib\core\database\database_helper.dart:604:22 - Undefined name 'database'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - lib\core\database\database_helper.dart:618:22 - Undefined name 'database'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - lib\core\database\database_helper.dart:625:22 - Undefined name 'database'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - lib\core\database\database_helper.dart:631:22 - Undefined name 'database'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - lib\core\database\database_helper.dart:636:22 - Undefined name 'database'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - lib\core\database\database_helper.dart:641:22 - Undefined name 'database'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - lib\core\database\database_helper.dart:647:9 - Undefined name '_database'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - lib\core\database\database_helper.dart:648:13 - Undefined name '_database'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - lib\core\database\database_helper.dart:649:7 - Undefined name '_database'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - lib\core\database\database_helper.dart:652:1 - Expected a method, getter, setter or operator declaration. This appears to be incomplete code. Try removing it or completing it. - expected_executable
+  error - lib\core\providers\auth_provider.dart:15:46 - The method 'loginUser' isn't defined for the type 'DatabaseHelper'. Try correcting the name to the name of an existing method, or defining a method named 'loginUser'. - undefined_method
+  error - lib\core\services\backup_service.dart:55:21 - The method 'close' isn't defined for the type 'DatabaseHelper'. Try correcting the name to the name of an existing method, or defining a method named 'close'. - undefined_method
+  error - lib\features\audit\data\audit_repository.dart:13:28 - The method 'insert' isn't defined for the type 'DatabaseHelper'. Try correcting the name to the name of an existing method, or defining a method named 'insert'. - undefined_method
+  error - lib\features\auth\data\auth_repository.dart:11:61 - The method 'query' isn't defined for the type 'DatabaseHelper'. Try correcting the name to the name of an existing method, or defining a method named 'query'. - undefined_method
+  error - lib\features\auth\data\auth_repository.dart:24:28 - The method 'insert' isn't defined for the type 'DatabaseHelper'. Try correcting the name to the name of an existing method, or defining a method named 'insert'. - undefined_method
+  error - lib\features\auth\data\auth_repository.dart:28:61 - The method 'query' isn't defined for the type 'DatabaseHelper'. Try correcting the name to the name of an existing method, or defining a method named 'query'. - undefined_method
+  error - lib\features\auth\data\auth_repository.dart:33:28 - The method 'update' isn't defined for the type 'DatabaseHelper'. Try correcting the name to the name of an existing method, or defining a method named 'update'. - undefined_method
+  error - lib\features\auth\data\auth_repository.dart:42:28 - The method 'update' isn't defined for the type 'DatabaseHelper'. Try correcting the name to the name of an existing method, or defining a method named 'update'. - undefined_method
+  error - lib\features\day_business\data\day_business_repository.dart:14:28 - The method 'insert' isn't defined for the type 'DatabaseHelper'. Try correcting the name to the name of an existing method, or defining a method named 'insert'. - undefined_method
+  error - lib\features\day_business\data\day_business_repository.dart:18:61 - The method 'query' isn't defined for the type 'DatabaseHelper'. Try correcting the name to the name of an existing method, or defining a method named 'query'. - undefined_method
+  error - lib\features\day_business\data\day_business_repository.dart:30:21 - The method 'update' isn't defined for the type 'DatabaseHelper'. Try correcting the name to the name of an existing method, or defining a method named 'update'. - undefined_method
+  error - lib\features\day_business\data\day_business_repository.dart:46:61 - The method 'query' isn't defined for the type 'DatabaseHelper'. Try correcting the name to the name of an existing method, or defining a method named 'query'. - undefined_method
+  error - lib\features\day_business\data\day_business_repository.dart:57:28 - The method 'query' isn't defined for the type 'DatabaseHelper'. Try correcting the name to the name of an existing method, or defining a method named 'query'. - undefined_method
+  error - lib\features\day_business\data\day_business_repository.dart:71:28 - The method 'insert' isn't defined for the type 'DatabaseHelper'. Try correcting the name to the name of an existing method, or defining a method named 'insert'. - undefined_method
+  error - lib\features\day_business\data\day_business_repository.dart:75:61 - The method 'query' isn't defined for the type 'DatabaseHelper'. Try correcting the name to the name of an existing method, or defining a method named 'query'. - undefined_method
+  error - lib\features\day_business\data\day_business_repository.dart:104:28 - The method 'insert' isn't defined for the type 'DatabaseHelper'. Try correcting the name to the name of an existing method, or defining a method named 'insert'. - undefined_method
+  error - lib\features\master\data\master_repository.dart:16:61 - The method 'query' isn't defined for the type 'DatabaseHelper'. Try correcting the name to the name of an existing method, or defining a method named 'query'. - undefined_method
+  error - lib\features\master\data\master_repository.dart:21:28 - The method 'insert' isn't defined for the type 'DatabaseHelper'. Try correcting the name to the name of an existing method, or defining a method named 'insert'. - undefined_method
+  error - lib\features\master\data\master_repository.dart:47:28 - The method 'insert' isn't defined for the type 'DatabaseHelper'. Try correcting the name to the name of an existing method, or defining a method named 'insert'. - undefined_method
+  error - lib\features\master\data\master_repository.dart:51:61 - The method 'query' isn't defined for the type 'DatabaseHelper'. Try correcting the name to the name of an existing method, or defining a method named 'query'. - undefined_method
+  error - lib\features\master\data\master_repository.dart:56:28 - The method 'update' isn't defined for the type 'DatabaseHelper'. Try correcting the name to the name of an existing method, or defining a method named 'update'. - undefined_method
+  error - lib\features\master\data\master_repository.dart:61:28 - The method 'insert' isn't defined for the type 'DatabaseHelper'. Try correcting the name to the name of an existing method, or defining a method named 'insert'. - undefined_method
+  error - lib\features\master\data\master_repository.dart:65:61 - The method 'query' isn't defined for the type 'DatabaseHelper'. Try correcting the name to the name of an existing method, or defining a method named 'query'. - undefined_method
+  error - lib\features\master\data\master_repository.dart:71:28 - The method 'insert' isn't defined for the type 'DatabaseHelper'. Try correcting the name to the name of an existing method, or defining a method named 'insert'. - undefined_method
+  error - lib\features\master\data\master_repository.dart:75:61 - The method 'query' isn't defined for the type 'DatabaseHelper'. Try correcting the name to the name of an existing method, or defining a method named 'query'. - undefined_method
+  error - lib\features\master\data\master_repository.dart:80:21 - The method 'update' isn't defined for the type 'DatabaseHelper'. Try correcting the name to the name of an existing method, or defining a method named 'update'. - undefined_method
+  error - lib\features\master\data\master_repository.dart:117:29 - The method 'query' isn't defined for the type 'DatabaseHelper'. Try correcting the name to the name of an existing method, or defining a method named 'query'. - undefined_method
+  error - lib\features\master\data\master_repository.dart:123:28 - The method 'insert' isn't defined for the type 'DatabaseHelper'. Try correcting the name to the name of an existing method, or defining a method named 'insert'. - undefined_method
+  error - lib\features\master\data\master_repository.dart:127:61 - The method 'query' isn't defined for the type 'DatabaseHelper'. Try correcting the name to the name of an existing method, or defining a method named 'query'. - undefined_method
+  error - lib\features\master\data\master_repository.dart:133:28 - The method 'insert' isn't defined for the type 'DatabaseHelper'. Try correcting the name to the name of an existing method, or defining a method named 'insert'. - undefined_method
+  error - lib\features\master\data\master_repository.dart:137:61 - The method 'query' isn't defined for the type 'DatabaseHelper'. Try correcting the name to the name of an existing method, or defining a method named 'query'. - undefined_method
+  error - lib\features\master\presentation\screens\asset_master_screen.dart:55:29 - The name 'TankDialog' isn't a class. Try correcting the name to match an existing class. - creation_with_non_type
+  error - lib\features\master\presentation\screens\mpd_master_screen.dart:173:37 - Undefined name 'productListProvider'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+warning - lib\core\services\license_validator.dart:10:23 - The value of the field '_publicKeyPem' isn't used. Try removing the field, or using it. - unused_field
+warning - lib\core\theme\app_theme.dart:24:24 - The value of the field '_context' isn't used. Try removing the field, or using it. - unused_field
+warning - lib\features\auth\presentation\screens\user_management_screen.dart:18:14 - The value of the field '_isLoading' isn't used. Try removing the field, or using it. - unused_field
+warning - lib\features\auth\presentation\screens\user_management_screen.dart:83:11 - The value of 'refresh' should be used. Try using the result by invoking a member, passing it to a function, or returning it from this function. - unused_result
+warning - lib\features\auth\presentation\screens\user_management_screen.dart:141:21 - The value of 'refresh' should be used. Try using the result by invoking a member, passing it to a function, or returning it from this function. - unused_result
+warning - lib\features\auth\presentation\screens\user_management_screen.dart:210:22 - The value of 'refresh' should be used. Try using the result by invoking a member, passing it to a function, or returning it from this function. - unused_result
+warning - lib\features\dashboard\presentation\widgets\alert_drawer.dart:116:7 - This default clause is covered by the previous cases. Try removing the default clause, or restructuring the preceding patterns. - unreachable_switch_default
+warning - lib\features\day_business\presentation\controllers\day_business_controller.dart:109:11 - The value of 'refresh' should be used. Try using the result by invoking a member, passing it to a function, or returning it from this function. - unused_result
+warning - lib\features\day_business\presentation\screens\counter_sales_screen.dart:21:18 - The value of the field '_selectedEmployee' isn't used. Try removing the field, or using it. - unused_field
+warning - lib\features\day_business\presentation\screens\day_settlement_screen.dart:20:9 - The value of the local variable 'logic' isn't used. Try removing the variable or using it. - unused_local_variable
+warning - lib\features\day_business\presentation\screens\day_settlement_screen.dart:23:73 - Dead code. Try removing the code, or fixing the code before it so that it can be reached. - dead_code
+warning - lib\features\day_business\presentation\screens\day_settlement_screen.dart:23:76 - The left operand can't be null, so the right operand is never executed. Try removing the operator and the right operand. - dead_null_aware_expression
+warning - lib\features\day_business\presentation\screens\shift_opening_screen.dart:36:13 - The value of the local variable 'products' isn't used. Try removing the variable or using it. - unused_local_variable
+warning - lib\features\help\presentation\user_guide_screen.dart:13:10 - The value of the field '_searchQuery' isn't used. Try removing the field, or using it. - unused_field
+warning - lib\features\reports\presentation\screens\stock_report_screen.dart:12:11 - The value of the local variable 'productsAsync' isn't used. Try removing the variable or using it. - unused_local_variable
+   info - lib\core\services\license_validator.dart:26:9 - Don't invoke 'print' in production code. Try using a logging framework. - avoid_print
+   info - lib\core\services\license_validator.dart:34:11 - Don't invoke 'print' in production code. Try using a logging framework. - avoid_print
+   info - lib\core\services\license_validator.dart:45:7 - Don't invoke 'print' in production code. Try using a logging framework. - avoid_print
+   info - lib\core\services\session_service.dart:29:5 - Don't invoke 'print' in production code. Try using a logging framework. - avoid_print
+   info - lib\core\theme\app_theme.dart:39:9 - 'background' is deprecated and shouldn't be used. Use surface instead. This feature was deprecated after v3.18.0-0.1.pre. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\core\theme\app_theme.dart:93:9 - 'background' is deprecated and shouldn't be used. Use surface instead. This feature was deprecated after v3.18.0-0.1.pre. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\core\theme\app_theme.dart:117:33 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\core\theme\app_theme.dart:120:54 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\core\theme\app_theme.dart:124:54 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\features\auth\presentation\screens\profile_screen.dart:68:48 - Don't use 'BuildContext's across async gaps. Try rewriting the code to not use the 'BuildContext', or guard the use with a 'mounted' check. - use_build_context_synchronously
+   info - lib\features\auth\presentation\screens\welcome_screen.dart:38:37 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\features\dashboard\dashboard_page.dart:170:13 - Statements in an if should be enclosed in a block. Try wrapping the statement in a block. - curly_braces_in_flow_control_structures
+   info - lib\features\dashboard\dashboard_page.dart:172:13 - Statements in an if should be enclosed in a block. Try wrapping the statement in a block. - curly_braces_in_flow_control_structures
+   info - lib\features\dashboard\dashboard_page.dart:174:13 - Statements in an if should be enclosed in a block. Try wrapping the statement in a block. - curly_braces_in_flow_control_structures
+   info - lib\features\dashboard\dashboard_page.dart:295:39 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\features\dashboard\presentation\screens\dashboard_page.dart:152:40 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\features\dashboard\presentation\screens\dashboard_page.dart:153:42 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\features\dashboard\presentation\screens\dashboard_page.dart:185:42 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\features\dashboard\presentation\widgets\dashboard_widgets.dart:42:56 - Statements in an if should be enclosed in a block. Try wrapping the statement in a block. - curly_braces_in_flow_control_structures
+   info - lib\features\dashboard\presentation\widgets\dashboard_widgets.dart:43:10 - Statements in an if should be enclosed in a block. Try wrapping the statement in a block. - curly_braces_in_flow_control_structures
+   info - lib\features\dashboard\presentation\widgets\dashboard_widgets.dart:52:51 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\features\dashboard\presentation\widgets\dashboard_widgets.dart:75:41 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\features\dashboard\presentation\widgets\dashboard_widgets.dart:231:82 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\features\day_business\presentation\screens\fuel_sale_grid_page.dart:89:76 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\features\day_business\presentation\screens\fuel_sale_grid_page.dart:131:46 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\features\day_business\presentation\screens\fuel_sale_grid_page.dart:131:136 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\features\day_business\presentation\screens\fuel_sale_grid_page.dart:169:28 - Don't use 'BuildContext's across async gaps. Try rewriting the code to not use the 'BuildContext', or guard the use with a 'mounted' check. - use_build_context_synchronously
+   info - lib\features\day_business\presentation\screens\fuel_sale_grid_page.dart:171:28 - Don't use 'BuildContext's across async gaps. Try rewriting the code to not use the 'BuildContext', or guard the use with a 'mounted' check. - use_build_context_synchronously
+   info - lib\features\license\presentation\widgets\trial_banner_widget.dart:49:39 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\features\reports\domain\daily_report_generator.dart:55:15 - 'Table.fromTextArray' is deprecated and shouldn't be used. Use TableHelper.fromTextArray() instead. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\features\reports\presentation\screens\reports_dashboard.dart:53:44 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\features\reports\presentation\screens\reports_dashboard.dart:55:49 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\features\reports\presentation\screens\reports_dashboard.dart:62:54 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\features\settings\presentation\screens\ro_settings_screen.dart:390:33 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\features\settings\presentation\screens\settings_hub_screen.dart:130:26 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\features\settings\presentation\screens\settings_hub_screen.dart:149:26 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+
+147 issues found.

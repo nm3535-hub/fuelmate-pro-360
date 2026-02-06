@@ -1,0 +1,84 @@
+Analyzing day_business...                                       
+
+  error - The method 'insert' isn't defined for the type 'DatabaseHelper' - lib\features\day_business\data\day_business_repository.dart:15:28 - undefined_method
+  error - The method 'query' isn't defined for the type 'DatabaseHelper' - lib\features\day_business\data\day_business_repository.dart:19:61 - undefined_method
+  error - The method 'update' isn't defined for the type 'DatabaseHelper' - lib\features\day_business\data\day_business_repository.dart:31:21 - undefined_method
+  error - The method 'query' isn't defined for the type 'DatabaseHelper' - lib\features\day_business\data\day_business_repository.dart:47:61 - undefined_method
+  error - The method 'query' isn't defined for the type 'DatabaseHelper' - lib\features\day_business\data\day_business_repository.dart:58:28 - undefined_method
+  error - The method 'insert' isn't defined for the type 'DatabaseHelper' - lib\features\day_business\data\day_business_repository.dart:72:28 - undefined_method
+  error - The method 'query' isn't defined for the type 'DatabaseHelper' - lib\features\day_business\data\day_business_repository.dart:76:61 - undefined_method
+  error - The method 'insert' isn't defined for the type 'DatabaseHelper' - lib\features\day_business\data\day_business_repository.dart:142:28 - undefined_method
+warning - Unused import: '../../../../data/models/product_model.dart' - lib\features\day_business\data\sales_repository.dart:5:8 - unused_import
+   info - The imported package 'sqflite' isn't a dependency of the importing package - lib\features\day_business\data\services\dip_density_service.dart:1:8 - depend_on_referenced_packages
+  error - Target of URI doesn't exist: 'package:sqflite/sqflite.dart' - lib\features\day_business\data\services\dip_density_service.dart:1:8 - uri_does_not_exist
+  error - Target of URI doesn't exist: 'models/dip_data_model.dart' - lib\features\day_business\data\services\dip_density_service.dart:3:8 - uri_does_not_exist
+  error - The name 'DipDataModel' isn't a type, so it can't be used as a type argument - lib\features\day_business\data\services\dip_density_service.dart:9:36 - non_type_as_type_argument
+  error - The name 'DipDataModel' isn't a type, so it can't be used as a type argument - lib\features\day_business\data\services\dip_density_service.dart:21:15 - non_type_as_type_argument
+  error - Undefined name 'DipDataModel' - lib\features\day_business\data\services\dip_density_service.dart:39:14 - undefined_identifier
+  error - The name 'DipDataModel' isn't a type, so it can't be used as a type argument - lib\features\day_business\data\services\dip_density_service.dart:44:15 - non_type_as_type_argument
+  error - Undefined name 'DipDataModel' - lib\features\day_business\data\services\dip_density_service.dart:59:14 - undefined_identifier
+warning - The value of 'refresh' should be used - lib\features\day_business\presentation\controllers\day_business_controller.dart:109:11 - unused_result
+warning - Unused import: '../../../../data/models/fuel_tank_model.dart' - lib\features\day_business\presentation\controllers\dip_density_controller.dart:4:8 - unused_import
+warning - Unused import: '../../../../data/models/product_model.dart' - lib\features\day_business\presentation\controllers\sales_controller.dart:3:8 - unused_import
+warning - The value of the field '_selectedEmployee' isn't used - lib\features\day_business\presentation\screens\counter_sales_screen.dart:21:18 - unused_field
+warning - The operand must be 'null', so the condition is always 'true' - lib\features\day_business\presentation\screens\day_entry_screen.dart:58:14 - unnecessary_null_comparison
+warning - The value of the local variable 'logic' isn't used - lib\features\day_business\presentation\screens\day_settlement_screen.dart:20:9 - unused_local_variable
+warning - Dead code - lib\features\day_business\presentation\screens\day_settlement_screen.dart:23:73 - dead_code
+warning - The left operand can't be null, so the right operand is never executed - lib\features\day_business\presentation\screens\day_settlement_screen.dart:23:76 - dead_null_aware_expression
+  error - Target of URI doesn't exist: '../../data/models/dip_data_model.dart' - lib\features\day_business\presentation\screens\dip_density\density_register_screen.dart:2:8 - uri_does_not_exist
+  error - Target of URI doesn't exist: '../../data/services/dip_density_service.dart' - lib\features\day_business\presentation\screens\dip_density\density_register_screen.dart:3:8 - uri_does_not_exist
+  error - Undefined class 'DipDensityService' - lib\features\day_business\presentation\screens\dip_density\density_register_screen.dart:13:9 - undefined_class
+  error - The method 'DipDensityService' isn't defined for the type '_DensityRegisterScreenState' - lib\features\day_business\presentation\screens\dip_density\density_register_screen.dart:13:38 - undefined_method
+  error - The name 'DipDataModel' isn't a type, so it can't be used as a type argument - lib\features\day_business\presentation\screens\dip_density\density_register_screen.dart:14:20 - non_type_as_type_argument
+  error - The name 'DipDataModel' isn't a type, so it can't be used as a type argument - lib\features\day_business\presentation\screens\dip_density\density_register_screen.dart:41:32 - non_type_as_type_argument
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\day_business\presentation\screens\dip_density\density_register_screen.dart:63:71 - deprecated_member_use
+  error - Target of URI doesn't exist: '../../../../core/providers/core_providers.dart' - lib\features\day_business\presentation\screens\dip_density\dip_density_screen.dart:3:8 - uri_does_not_exist
+  error - Target of URI doesn't exist: '../../../../core/providers/auth_provider.dart' - lib\features\day_business\presentation\screens\dip_density\dip_density_screen.dart:4:8 - uri_does_not_exist
+  error - Target of URI doesn't exist: '../controllers/dip_density_controller.dart' - lib\features\day_business\presentation\screens\dip_density\dip_density_screen.dart:5:8 - uri_does_not_exist
+  error - Undefined name 'dipDensityControllerProvider' - lib\features\day_business\presentation\screens\dip_density\dip_density_screen.dart:17:32 - undefined_identifier
+  error - Undefined name 'authProvider' - lib\features\day_business\presentation\screens\dip_density\dip_density_screen.dart:18:28 - undefined_identifier
+   info - 'MaterialStateProperty' is deprecated and shouldn't be used. Use WidgetStateProperty instead. Moved to the Widgets layer to make code available outside of Material. This feature was deprecated after v3.19.0-0.3.pre - lib\features\day_business\presentation\screens\dip_density\dip_density_screen.dart:79:40 - deprecated_member_use
+   info - 'dataRowHeight' is deprecated and shouldn't be used. Migrate to use dataRowMinHeight and dataRowMaxHeight instead. This feature was deprecated after v3.7.0-5.0.pre - lib\features\day_business\presentation\screens\dip_density\dip_density_screen.dart:81:23 - deprecated_member_use
+   info - 'MaterialStateProperty' is deprecated and shouldn't be used. Use WidgetStateProperty instead. Moved to the Widgets layer to make code available outside of Material. This feature was deprecated after v3.19.0-0.3.pre - lib\features\day_business\presentation\screens\dip_density\dip_density_screen.dart:95:34 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\day_business\presentation\screens\dip_density\dip_density_screen.dart:96:64 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\day_business\presentation\screens\dip_density\dip_density_screen.dart:113:78 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\day_business\presentation\screens\dip_density\dip_density_screen.dart:115:97 - deprecated_member_use
+  error - Undefined name 'dipDensityControllerProvider' - lib\features\day_business\presentation\screens\dip_density\dip_density_screen.dart:129:60 - undefined_identifier
+  error - Undefined name 'dipDensityControllerProvider' - lib\features\day_business\presentation\screens\dip_density\dip_density_screen.dart:133:60 - undefined_identifier
+  error - Undefined name 'dipDensityControllerProvider' - lib\features\day_business\presentation\screens\dip_density\dip_density_screen.dart:137:60 - undefined_identifier
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\day_business\presentation\screens\dip_density\dip_density_screen.dart:164:51 - deprecated_member_use
+  error - Undefined name 'dipDensityControllerProvider' - lib\features\day_business\presentation\screens\dip_density\dip_density_screen.dart:179:56 - undefined_identifier
+   info - Don't use 'BuildContext's across async gaps - lib\features\day_business\presentation\screens\dip_density\dip_density_screen.dart:181:48 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\features\day_business\presentation\screens\dip_density\dip_density_screen.dart:185:49 - use_build_context_synchronously
+   info - The imported package 'provider' isn't a dependency of the importing package - lib\features\day_business\presentation\screens\dip_density\lorry_receipt_screen.dart:3:8 - depend_on_referenced_packages
+  error - Target of URI doesn't exist: 'package:provider/provider.dart' - lib\features\day_business\presentation\screens\dip_density\lorry_receipt_screen.dart:3:8 - uri_does_not_exist
+  error - Target of URI doesn't exist: '../services/database_helper.dart' - lib\features\day_business\presentation\screens\dip_density\lorry_receipt_screen.dart:4:8 - uri_does_not_exist
+  error - Target of URI doesn't exist: '../models/data.dart' - lib\features\day_business\presentation\screens\dip_density\lorry_receipt_screen.dart:5:8 - uri_does_not_exist
+  error - Target of URI doesn't exist: '../services/subscription_service.dart' - lib\features\day_business\presentation\screens\dip_density\lorry_receipt_screen.dart:7:8 - uri_does_not_exist
+  error - Target of URI doesn't exist: 'subscription_screen.dart' - lib\features\day_business\presentation\screens\dip_density\lorry_receipt_screen.dart:8:8 - uri_does_not_exist
+   info - Statements in an if should be enclosed in a block - lib\features\day_business\presentation\screens\dip_density\lorry_receipt_screen.dart:63:43 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block - lib\features\day_business\presentation\screens\dip_density\lorry_receipt_screen.dart:64:54 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block - lib\features\day_business\presentation\screens\dip_density\lorry_receipt_screen.dart:65:57 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block - lib\features\day_business\presentation\screens\dip_density\lorry_receipt_screen.dart:66:46 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block - lib\features\day_business\presentation\screens\dip_density\lorry_receipt_screen.dart:67:44 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block - lib\features\day_business\presentation\screens\dip_density\lorry_receipt_screen.dart:68:43 - curly_braces_in_flow_control_structures
+  error - Undefined name 'companyData' - lib\features\day_business\presentation\screens\dip_density\lorry_receipt_screen.dart:70:28 - undefined_identifier
+  error - Undefined name 'companyData' - lib\features\day_business\presentation\screens\dip_density\lorry_receipt_screen.dart:71:26 - undefined_identifier
+  error - Undefined name 'DatabaseHelper' - lib\features\day_business\presentation\screens\dip_density\lorry_receipt_screen.dart:82:27 - undefined_identifier
+  error - Undefined class 'DipChart' - lib\features\day_business\presentation\screens\dip_density\lorry_receipt_screen.dart:115:29 - undefined_class
+  error - Undefined class 'DipChart' - lib\features\day_business\presentation\screens\dip_density\lorry_receipt_screen.dart:140:9 - undefined_class
+  error - The name 'DipChart' isn't a type, so it can't be used in an 'as' expression - lib\features\day_business\presentation\screens\dip_density\lorry_receipt_screen.dart:140:34 - cast_to_non_type
+  error - Undefined name 'DatabaseHelper' - lib\features\day_business\presentation\screens\dip_density\lorry_receipt_screen.dart:191:11 - undefined_identifier
+  error - Undefined name 'Provider' - lib\features\day_business\presentation\screens\dip_density\lorry_receipt_screen.dart:204:23 - undefined_identifier
+  error - The name 'SubscriptionService' isn't a type, so it can't be used as a type argument - lib\features\day_business\presentation\screens\dip_density\lorry_receipt_screen.dart:204:35 - non_type_as_type_argument
+  error - The name 'SubscriptionScreen' isn't a class - lib\features\day_business\presentation\screens\dip_density\lorry_receipt_screen.dart:244:87 - creation_with_non_type
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\day_business\presentation\screens\dip_density\lorry_receipt_screen.dart:431:60 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\day_business\presentation\screens\dip_density\lorry_receipt_screen.dart:432:57 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\day_business\presentation\screens\fuel_sale_grid_page.dart:89:76 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\day_business\presentation\screens\fuel_sale_grid_page.dart:131:46 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\day_business\presentation\screens\fuel_sale_grid_page.dart:131:136 - deprecated_member_use
+   info - Don't use 'BuildContext's across async gaps - lib\features\day_business\presentation\screens\fuel_sale_grid_page.dart:169:28 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\features\day_business\presentation\screens\fuel_sale_grid_page.dart:171:28 - use_build_context_synchronously
+warning - The value of the local variable 'products' isn't used - lib\features\day_business\presentation\screens\shift_opening_screen.dart:36:13 - unused_local_variable
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\features\day_business\presentation\widgets\fuel_sale_widget.dart:254:30 - deprecated_member_use
+

@@ -1,0 +1,85 @@
+Analyzing fuelmate_pro_360...                                   
+
+warning - The value of the local variable 'db' isn't used - lib\data\repositories\financial_repository.dart:26:11 - unused_local_variable
+  error - Undefined name 'res' - lib\data\repositories\financial_repository.dart:27:12 - undefined_identifier
+  error - Target of URI doesn't exist: '../../purchase/providers/financial_providers.dart' - lib\features\billing\presentation\controllers\billing_controller.dart:3:8 - uri_does_not_exist
+  error - Undefined name 'financialRepositoryProvider' - lib\features\billing\presentation\controllers\billing_controller.dart:6:26 - undefined_identifier
+  error - Undefined name 'financialRepositoryProvider' - lib\features\billing\presentation\controllers\billing_controller.dart:18:29 - undefined_identifier
+warning - The value of 'refresh' should be used - lib\features\billing\presentation\controllers\billing_controller.dart:20:11 - unused_result
+   info - The private field _date could be 'final' - lib\features\billing\presentation\screens\billing_entry_screen.dart:19:12 - prefer_final_fields
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\features\billing\presentation\screens\billing_entry_screen.dart:94:17 - deprecated_member_use
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\features\billing\presentation\screens\billing_entry_screen.dart:105:21 - deprecated_member_use
+warning - Unused import: '../../../../data/models/fuel_tank_model.dart' - lib\features\day_business\domain\logic\stock_logic.dart:2:8 - unused_import
+warning - The value of the local variable 'startStock' isn't used - lib\features\day_business\domain\logic\stock_logic.dart:23:14 - unused_local_variable
+  error - The method 'getNozzlesByTank' isn't defined for the type 'MasterRepository' - lib\features\day_business\domain\logic\stock_logic.dart:42:41 - undefined_method
+warning - The value of 'refresh' should be used - lib\features\day_business\presentation\controllers\day_business_controller.dart:37:11 - unused_result
+warning - The value of 'refresh' should be used - lib\features\day_business\presentation\controllers\day_business_controller.dart:73:11 - unused_result
+warning - The value of 'refresh' should be used - lib\features\day_business\presentation\controllers\day_business_controller.dart:86:11 - unused_result
+warning - Unused import: 'day_business_controller.dart' - lib\features\day_business\presentation\controllers\expense_controller.dart:4:8 - unused_import
+warning - Unused import: '../../../master/presentation/controllers/asset_controller.dart' - lib\features\day_business\presentation\controllers\sales_entry_controller.dart:6:8 - unused_import
+warning - Unused import: 'day_business_controller.dart' - lib\features\day_business\presentation\controllers\sales_entry_controller.dart:7:8 - unused_import
+  error - The named parameter 'party' is required, but there's no corresponding argument - lib\features\day_business\presentation\screens\credit_entry_screen.dart:34:62 - missing_required_argument
+  error - The named parameter 'partyId' isn't defined - lib\features\day_business\presentation\screens\credit_entry_screen.dart:36:10 - undefined_named_parameter
+  error - The named parameter 'itemDetails' isn't defined - lib\features\day_business\presentation\screens\credit_entry_screen.dart:40:10 - undefined_named_parameter
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\features\day_business\presentation\screens\credit_sales_screen.dart:60:27 - deprecated_member_use
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\features\day_business\presentation\screens\credit_sales_screen.dart:125:27 - deprecated_member_use
+warning - The value of the local variable 'productsAsync' isn't used - lib\features\day_business\presentation\screens\day_entry_screen.dart:66:11 - unused_local_variable
+  error - Unexpected text 'return' - lib\features\day_business\presentation\screens\day_entry_screen.dart:70:5 - unexpected_token
+  error - Too many positional arguments: 0 expected, but 1 found - lib\features\day_business\presentation\screens\day_entry_screen.dart:70:12 - extra_positional_arguments_could_be_named
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\features\day_business\presentation\screens\day_entry_screen.dart:91:31 - deprecated_member_use
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\features\day_business\presentation\screens\day_entry_screen.dart:113:31 - deprecated_member_use
+  error - Expected to find ')' - lib\features\day_business\presentation\screens\day_entry_screen.dart:187:6 - expected_token
+warning - The value of the local variable 'logic' isn't used - lib\features\day_business\presentation\screens\day_settlement_screen.dart:20:9 - unused_local_variable
+warning - Dead code - lib\features\day_business\presentation\screens\day_settlement_screen.dart:23:73 - dead_code
+warning - The left operand can't be null, so the right operand is never executed - lib\features\day_business\presentation\screens\day_settlement_screen.dart:23:76 - dead_null_aware_expression
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\features\day_business\presentation\screens\expenses_screen.dart:56:25 - deprecated_member_use
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\features\day_business\presentation\screens\expenses_screen.dart:83:27 - deprecated_member_use
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\features\day_business\presentation\screens\payment_entry_screen.dart:36:19 - deprecated_member_use
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\features\day_business\presentation\screens\payment_entry_screen.dart:49:17 - deprecated_member_use
+warning - Unused import: 'day_entry_screen.dart' - lib\features\day_business\presentation\screens\shift_management_screen.dart:5:8 - unused_import
+warning - Unused import: 'payment_entry_screen.dart' - lib\features\day_business\presentation\screens\shift_management_screen.dart:6:8 - unused_import
+warning - Unused import: 'credit_entry_screen.dart' - lib\features\day_business\presentation\screens\shift_management_screen.dart:7:8 - unused_import
+warning - Unused import: 'expenses_screen.dart' - lib\features\day_business\presentation\screens\shift_management_screen.dart:8:8 - unused_import
+  error - The method '_startShift' isn't defined for the type 'ShiftManagementScreen' - lib\features\day_business\presentation\screens\shift_management_screen.dart:52:30 - undefined_method
+  error - The named parameter 'onPressed' is required, but there's no corresponding argument - lib\features\day_business\presentation\screens\shift_management_screen.dart:72:25 - missing_required_argument
+  error - Function expressions can't be named - lib\features\day_business\presentation\screens\shift_management_screen.dart:74:10 - named_function_expression
+  error - Too many positional arguments: 0 expected, but 3 found - lib\features\day_business\presentation\screens\shift_management_screen.dart:74:27 - extra_positional_arguments_could_be_named
+  error - The method 'DateFormat' isn't defined for the type 'ShiftManagementScreen' - lib\features\day_business\presentation\screens\shift_management_screen.dart:85:20 - undefined_method
+  error - Expected to find ',' - lib\features\day_business\presentation\screens\shift_management_screen.dart:94:3 - expected_token
+  error - Function expressions can't be named - lib\features\day_business\presentation\screens\shift_management_screen.dart:94:10 - named_function_expression
+  error - Expected to find ',' - lib\features\day_business\presentation\screens\shift_management_screen.dart:111:3 - expected_token
+  error - Function expressions can't be named - lib\features\day_business\presentation\screens\shift_management_screen.dart:111:16 - named_function_expression
+  error - Expected to find ';' - lib\features\day_business\presentation\screens\shift_management_screen.dart:126:3 - expected_token
+warning - Dead code - lib\features\day_business\presentation\screens\shift_management_screen.dart:128:3 - dead_code
+  error - Expected to find ')' - lib\features\day_business\presentation\screens\shift_management_screen.dart:128:3 - expected_token
+  error - Expected to find ']' - lib\features\day_business\presentation\screens\shift_management_screen.dart:128:3 - expected_token
+   info - The local variable '_confirmCloseShift' starts with an underscore - lib\features\day_business\presentation\screens\shift_management_screen.dart:128:8 - no_leading_underscores_for_local_identifiers
+warning - The declaration '_confirmCloseShift' isn't referenced - lib\features\day_business\presentation\screens\shift_management_screen.dart:128:8 - unused_element
+  error - Expected to find '}' - lib\features\day_business\presentation\screens\shift_management_screen.dart:132:1 - expected_token
+  error - Target of URI doesn't exist: '../../core/database/database_helper.dart' - lib\features\master\data\master_repository.dart:1:8 - uri_does_not_exist
+  error - Undefined class 'DatabaseHelper' - lib\features\master\data\master_repository.dart:10:9 - undefined_class
+warning - The value of 'refresh' should be used - lib\features\master\presentation\controllers\asset_controller.dart:40:11 - unused_result
+warning - The value of 'refresh' should be used - lib\features\master\presentation\controllers\asset_controller.dart:64:11 - unused_result
+warning - The value of 'refresh' should be used - lib\features\master\presentation\controllers\employee_controller.dart:31:11 - unused_result
+  error - Undefined name 'masterRepositoryProvider' - lib\features\master\presentation\controllers\mpd_controller.dart:6:26 - undefined_identifier
+  error - Undefined name 'masterRepositoryProvider' - lib\features\master\presentation\controllers\mpd_controller.dart:18:29 - undefined_identifier
+warning - The value of 'refresh' should be used - lib\features\master\presentation\controllers\mpd_controller.dart:20:11 - unused_result
+warning - The value of 'refresh' should be used - lib\features\master\presentation\controllers\party_controller.dart:35:11 - unused_result
+warning - The value of 'refresh' should be used - lib\features\master\presentation\controllers\product_controller.dart:37:11 - unused_result
+warning - The value of 'refresh' should be used - lib\features\master\presentation\controllers\product_controller.dart:49:11 - unused_result
+warning - Unused import: '../../../../data/models/mpd_model.dart' - lib\features\master\presentation\screens\asset_master_screen.dart:8:8 - unused_import
+warning - Unused import: '../../../../data/models/employee_model.dart' - lib\features\master\presentation\screens\employee_master_screen.dart:3:8 - unused_import
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\features\master\presentation\screens\employee_master_screen.dart:96:15 - deprecated_member_use
+warning - Unused import: '../../../../data/models/mpd_model.dart' - lib\features\master\presentation\screens\mpd_master_screen.dart:4:8 - unused_import
+  error - Target of URI doesn't exist: '../widgets/master_scaffold.dart' - lib\features\master\presentation\screens\mpd_master_screen.dart:5:8 - uri_does_not_exist
+warning - Unused import: '../../../../data/models/party_model.dart' - lib\features\master\presentation\screens\party_master_screen.dart:3:8 - unused_import
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\features\master\presentation\screens\party_master_screen.dart:111:17 - deprecated_member_use
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\features\master\presentation\screens\product_master_screen.dart:124:15 - deprecated_member_use
+warning - The value of 'refresh' should be used - lib\features\purchase\presentation\controllers\purchase_controller.dart:20:11 - unused_result
+warning - Unused import: '../../../../data/models/product_model.dart' - lib\features\purchase\presentation\screens\purchase_entry_screen.dart:5:8 - unused_import
+warning - Unused import: '../../../../data/models/party_model.dart' - lib\features\purchase\presentation\screens\purchase_entry_screen.dart:6:8 - unused_import
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\features\purchase\presentation\screens\purchase_entry_screen.dart:111:23 - deprecated_member_use
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\features\purchase\presentation\screens\purchase_entry_screen.dart:127:19 - deprecated_member_use
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\features\purchase\presentation\screens\purchase_entry_screen.dart:145:21 - deprecated_member_use
+   info - 'Table.fromTextArray' is deprecated and shouldn't be used. Use TableHelper.fromTextArray() instead - lib\features\reports\domain\daily_report_generator.dart:42:15 - deprecated_member_use
+

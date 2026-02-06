@@ -1,0 +1,121 @@
+Analyzing fuelmate_pro_360...                                   
+
+  error - The name 'FlutureSecureStorage' isn't a class - lib\core\services\license_manager.dart:14:26 - creation_with_non_type
+warning - The operand can't be 'null', so the condition is always 'false' - lib\core\services\license_manager.dart:25:15 - unnecessary_null_comparison
+warning - Dead code - lib\core\services\license_manager.dart:25:24 - dead_code
+warning - The value of 'refresh' should be used - lib\features\billing\presentation\controllers\billing_controller.dart:20:11 - unused_result
+   info - The private field _date could be 'final' - lib\features\billing\presentation\screens\billing_entry_screen.dart:19:12 - prefer_final_fields
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\features\billing\presentation\screens\billing_entry_screen.dart:94:17 - deprecated_member_use
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\features\billing\presentation\screens\billing_entry_screen.dart:105:21 - deprecated_member_use
+  error - The class '_DashboardPageState' doesn't have an unnamed constructor - lib\features\dashboard\dashboard_page.dart:21:49 - new_with_undefined_constructor_default
+  error - The getter 'roName' isn't defined for the type 'Object' - lib\features\dashboard\dashboard_page.dart:141:37 - undefined_getter
+  error - The getter 'companyName' isn't defined for the type 'Object' - lib\features\dashboard\dashboard_page.dart:148:39 - undefined_getter
+  error - The getter 'sapCode' isn't defined for the type 'Object' - lib\features\dashboard\dashboard_page.dart:148:72 - undefined_getter
+  error - The getter 'location' isn't defined for the type 'Object' - lib\features\dashboard\dashboard_page.dart:148:101 - undefined_getter
+  error - The getter 'companyName' isn't defined for the type 'Object' - lib\features\dashboard\dashboard_page.dart:151:41 - undefined_getter
+  error - The getter 'sapCode' isn't defined for the type 'Object' - lib\features\dashboard\dashboard_page.dart:152:41 - undefined_getter
+  error - The getter 'sapCode' isn't defined for the type 'Object' - lib\features\dashboard\dashboard_page.dart:152:77 - undefined_getter
+  error - The getter 'location' isn't defined for the type 'Object' - lib\features\dashboard\dashboard_page.dart:153:41 - undefined_getter
+  error - The getter 'isNotEmpty' isn't defined for the type 'Object' - lib\features\dashboard\dashboard_page.dart:154:59 - undefined_getter
+   info - An uninitialized field should have an explicit type annotation - lib\features\dashboard\dashboard_page.dart:298:19 - prefer_typing_uninitialized_variables
+  error - Expected to find ';' - lib\features\dashboard\dashboard_page.dart:298:19 - expected_token
+  error - Variables must be declared using the keywords 'const', 'final', 'var' or a type name - lib\features\dashboard\dashboard_page.dart:298:19 - missing_const_final_var_or_type
+  error - Expected a class member - lib\features\dashboard\dashboard_page.dart:298:29 - expected_class_member
+  error - Constructors can't have a return type - lib\features\dashboard\dashboard_page.dart:298:31 - constructor_with_return_type
+  error - Methods must have an explicit list of parameters - lib\features\dashboard\dashboard_page.dart:298:42 - missing_method_parameters
+  error - The name of a constructor must match the name of the enclosing class - lib\features\dashboard\dashboard_page.dart:298:42 - invalid_constructor_name
+  error - '' isn't a field in the enclosing class - lib\features\dashboard\dashboard_page.dart:298:60 - initializer_for_non_existent_field
+  error - Expected an assignment after the field name - lib\features\dashboard\dashboard_page.dart:298:60 - missing_assignment_in_initializer
+  error - Expected an initializer - lib\features\dashboard\dashboard_page.dart:298:75 - missing_initializer
+   info - Empty constructor bodies should be written using a ';' rather than '{}' - lib\features\dashboard\dashboard_page.dart:299:17 - empty_constructor_bodies
+  error - '' isn't a field in the enclosing class - lib\features\dashboard\dashboard_page.dart:299:17 - initializer_for_non_existent_field
+  error - A function body must be provided - lib\features\dashboard\dashboard_page.dart:299:17 - missing_function_body
+  error - Expected a class member - lib\features\dashboard\dashboard_page.dart:299:17 - expected_class_member
+  error - Expected a class member - lib\features\dashboard\dashboard_page.dart:299:18 - expected_class_member
+  error - Expected a class member - lib\features\dashboard\dashboard_page.dart:300:15 - expected_class_member
+  error - Expected a class member - lib\features\dashboard\dashboard_page.dart:300:16 - expected_class_member
+  error - Expected a class member - lib\features\dashboard\dashboard_page.dart:301:13 - expected_class_member
+  error - Expected a class member - lib\features\dashboard\dashboard_page.dart:301:14 - expected_class_member
+  error - Expected a class member - lib\features\dashboard\dashboard_page.dart:302:11 - expected_class_member
+  error - Expected a class member - lib\features\dashboard\dashboard_page.dart:302:12 - expected_class_member
+  error - Expected a class member - lib\features\dashboard\dashboard_page.dart:303:9 - expected_class_member
+  error - Expected a class member - lib\features\dashboard\dashboard_page.dart:303:10 - expected_class_member
+  error - Expected a class member - lib\features\dashboard\dashboard_page.dart:304:7 - expected_class_member
+  error - Expected a class member - lib\features\dashboard\dashboard_page.dart:304:8 - expected_class_member
+  error - Expected a class member - lib\features\dashboard\dashboard_page.dart:305:5 - expected_class_member
+  error - Expected a class member - lib\features\dashboard\dashboard_page.dart:305:6 - expected_class_member
+  error - Undefined name '_mainModule' - lib\features\dashboard\dashboard_page.dart:315:9 - undefined_identifier
+  error - Undefined name '_mainModule' - lib\features\dashboard\dashboard_page.dart:320:9 - undefined_identifier
+  error - Undefined name '_mainModule' - lib\features\dashboard\dashboard_page.dart:325:9 - undefined_identifier
+  error - Undefined name '_mainModule' - lib\features\dashboard\dashboard_page.dart:330:9 - undefined_identifier
+  error - Undefined name '_mainModule' - lib\features\dashboard\dashboard_page.dart:335:9 - undefined_identifier
+  error - Undefined name '_mainModule' - lib\features\dashboard\dashboard_page.dart:340:9 - undefined_identifier
+  error - Undefined name '_mainModule' - lib\features\dashboard\dashboard_page.dart:345:9 - undefined_identifier
+  error - Undefined name 'widget' - lib\features\dashboard\dashboard_page.dart:346:37 - undefined_identifier
+  error - Undefined name '_subModule' - lib\features\dashboard\dashboard_page.dart:350:9 - undefined_identifier
+  error - Undefined name 'ref' - lib\features\dashboard\dashboard_page.dart:360:24 - undefined_identifier
+  error - Undefined name 'brandBlue' - lib\features\dashboard\dashboard_page.dart:459:24 - undefined_identifier
+  error - Expected a method, getter, setter or operator declaration - lib\features\dashboard\dashboard_page.dart:581:1 - expected_executable
+warning - Unused import: '../../../../data/models/fuel_tank_model.dart' - lib\features\day_business\domain\logic\stock_logic.dart:2:8 - unused_import
+warning - The value of the local variable 'startStock' isn't used - lib\features\day_business\domain\logic\stock_logic.dart:23:14 - unused_local_variable
+warning - The value of 'refresh' should be used - lib\features\day_business\presentation\controllers\day_business_controller.dart:37:11 - unused_result
+warning - The value of 'refresh' should be used - lib\features\day_business\presentation\controllers\day_business_controller.dart:73:11 - unused_result
+warning - The value of 'refresh' should be used - lib\features\day_business\presentation\controllers\day_business_controller.dart:86:11 - unused_result
+warning - Unused import: 'day_business_controller.dart' - lib\features\day_business\presentation\controllers\expense_controller.dart:4:8 - unused_import
+warning - Unused import: '../../../master/presentation/controllers/asset_controller.dart' - lib\features\day_business\presentation\controllers\sales_entry_controller.dart:6:8 - unused_import
+warning - Unused import: 'day_business_controller.dart' - lib\features\day_business\presentation\controllers\sales_entry_controller.dart:7:8 - unused_import
+warning - The value of the field '_selectedEmployee' isn't used - lib\features\day_business\presentation\screens\counter_sales_screen.dart:21:18 - unused_field
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\features\day_business\presentation\screens\credit_sales_screen.dart:60:27 - deprecated_member_use
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\features\day_business\presentation\screens\credit_sales_screen.dart:125:27 - deprecated_member_use
+warning - The value of the local variable 'productsAsync' isn't used - lib\features\day_business\presentation\screens\day_entry_screen.dart:66:11 - unused_local_variable
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\features\day_business\presentation\screens\day_entry_screen.dart:89:31 - deprecated_member_use
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\features\day_business\presentation\screens\day_entry_screen.dart:111:31 - deprecated_member_use
+warning - The value of the local variable 'logic' isn't used - lib\features\day_business\presentation\screens\day_settlement_screen.dart:20:9 - unused_local_variable
+warning - Dead code - lib\features\day_business\presentation\screens\day_settlement_screen.dart:23:73 - dead_code
+warning - The left operand can't be null, so the right operand is never executed - lib\features\day_business\presentation\screens\day_settlement_screen.dart:23:76 - dead_null_aware_expression
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\features\day_business\presentation\screens\expenses_screen.dart:56:25 - deprecated_member_use
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\features\day_business\presentation\screens\expenses_screen.dart:83:27 - deprecated_member_use
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\features\day_business\presentation\screens\payment_entry_screen.dart:36:19 - deprecated_member_use
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\features\day_business\presentation\screens\payment_entry_screen.dart:49:17 - deprecated_member_use
+  error - The method 'ASN1Parser' isn't defined for the type 'ActivationCodeValidator' - lib\features\license\domain\activation_code_validator.dart:105:24 - undefined_method
+  error - The name 'ASN1Sequence' isn't a type, so it can't be used in an 'as' expression - lib\features\license\domain\activation_code_validator.dart:106:52 - cast_to_non_type
+  error - The name 'ASN1BitString' isn't a type, so it can't be used in an 'as' expression - lib\features\license\domain\activation_code_validator.dart:107:60 - cast_to_non_type
+  error - The method 'ASN1Parser' isn't defined for the type 'ActivationCodeValidator' - lib\features\license\domain\activation_code_validator.dart:109:26 - undefined_method
+  error - The name 'ASN1Sequence' isn't a type, so it can't be used in an 'as' expression - lib\features\license\domain\activation_code_validator.dart:110:55 - cast_to_non_type
+  error - The name 'ASN1Integer' isn't a type, so it can't be used in an 'as' expression - lib\features\license\domain\activation_code_validator.dart:111:50 - cast_to_non_type
+  error - The name 'ASN1Integer' isn't a type, so it can't be used in an 'as' expression - lib\features\license\domain\activation_code_validator.dart:112:51 - cast_to_non_type
+warning - The value of 'refresh' should be used - lib\features\master\presentation\controllers\asset_controller.dart:40:11 - unused_result
+warning - The value of 'refresh' should be used - lib\features\master\presentation\controllers\asset_controller.dart:64:11 - unused_result
+warning - The value of 'refresh' should be used - lib\features\master\presentation\controllers\employee_controller.dart:31:11 - unused_result
+warning - Unused import: '../../data/master_repository.dart' - lib\features\master\presentation\controllers\mpd_controller.dart:4:8 - unused_import
+warning - The value of 'refresh' should be used - lib\features\master\presentation\controllers\mpd_controller.dart:25:11 - unused_result
+warning - The value of 'refresh' should be used - lib\features\master\presentation\controllers\party_controller.dart:35:11 - unused_result
+warning - The value of 'refresh' should be used - lib\features\master\presentation\controllers\product_controller.dart:37:11 - unused_result
+warning - The value of 'refresh' should be used - lib\features\master\presentation\controllers\product_controller.dart:49:11 - unused_result
+warning - Unused import: '../../../../data/models/mpd_model.dart' - lib\features\master\presentation\screens\asset_master_screen.dart:8:8 - unused_import
+warning - Unused import: '../../../../data/models/employee_model.dart' - lib\features\master\presentation\screens\employee_master_screen.dart:3:8 - unused_import
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\features\master\presentation\screens\employee_master_screen.dart:96:15 - deprecated_member_use
+warning - Unused import: '../../../../data/models/mpd_model.dart' - lib\features\master\presentation\screens\mpd_master_screen.dart:4:8 - unused_import
+warning - Unused import: '../../../../data/models/party_model.dart' - lib\features\master\presentation\screens\party_master_screen.dart:3:8 - unused_import
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\features\master\presentation\screens\party_master_screen.dart:111:17 - deprecated_member_use
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\features\master\presentation\screens\product_master_screen.dart:124:15 - deprecated_member_use
+warning - The value of 'refresh' should be used - lib\features\purchase\presentation\controllers\purchase_controller.dart:20:11 - unused_result
+warning - Unused import: '../../../../data/models/product_model.dart' - lib\features\purchase\presentation\screens\purchase_entry_screen.dart:5:8 - unused_import
+warning - Unused import: '../../../../data/models/party_model.dart' - lib\features\purchase\presentation\screens\purchase_entry_screen.dart:6:8 - unused_import
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\features\purchase\presentation\screens\purchase_entry_screen.dart:111:23 - deprecated_member_use
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\features\purchase\presentation\screens\purchase_entry_screen.dart:127:19 - deprecated_member_use
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\features\purchase\presentation\screens\purchase_entry_screen.dart:145:21 - deprecated_member_use
+   info - 'Table.fromTextArray' is deprecated and shouldn't be used. Use TableHelper.fromTextArray() instead - lib\features\reports\domain\daily_report_generator.dart:42:15 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\reports\presentation\screens\reports_dashboard.dart:109:34 - deprecated_member_use
+warning - The value of the local variable 'productsAsync' isn't used - lib\features\reports\presentation\screens\stock_report_screen.dart:12:11 - unused_local_variable
+  error - Target of URI doesn't exist: '../../../core/providers/core_providers.dart' - lib\features\settings\presentation\controllers\ro_settings_controller.dart:2:8 - uri_does_not_exist
+  error - Target of URI doesn't exist: '../../../data/repositories/ro_settings_repository.dart' - lib\features\settings\presentation\controllers\ro_settings_controller.dart:3:8 - uri_does_not_exist
+  error - Target of URI doesn't exist: '../../../data/models/ro_settings_model.dart' - lib\features\settings\presentation\controllers\ro_settings_controller.dart:4:8 - uri_does_not_exist
+  error - The name 'ROSettingsRepository' isn't a type, so it can't be used as a type argument - lib\features\settings\presentation\controllers\ro_settings_controller.dart:7:47 - non_type_as_type_argument
+  error - Undefined name 'databaseProvider' - lib\features\settings\presentation\controllers\ro_settings_controller.dart:8:24 - undefined_identifier
+  error - The function 'ROSettingsRepository' isn't defined - lib\features\settings\presentation\controllers\ro_settings_controller.dart:9:10 - undefined_function
+  error - The name 'ROSettingsModel' isn't a type, so it can't be used as a type argument - lib\features\settings\presentation\controllers\ro_settings_controller.dart:13:43 - non_type_as_type_argument
+  error - Undefined class 'ROSettingsModel' - lib\features\settings\presentation\controllers\ro_settings_controller.dart:24:31 - undefined_class
+  error - The argument type 'Object?' can't be assigned to the parameter type 'ROSettingsModel?'.  - lib\features\settings\presentation\screens\ro_settings_screen.dart:127:27 - argument_type_not_assignable
+
+117 issues found. (ran in 1.7s)

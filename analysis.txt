@@ -1,0 +1,27 @@
+Analyzing 2 items...                                            
+
+   info - Statements in an if should be enclosed in a block - lib\features\dashboard\dashboard_page.dart:181:13 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block - lib\features\dashboard\dashboard_page.dart:183:13 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block - lib\features\dashboard\dashboard_page.dart:185:13 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block - lib\features\dashboard\dashboard_page.dart:187:13 - curly_braces_in_flow_control_structures
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\dashboard\dashboard_page.dart:311:39 - deprecated_member_use
+  error - The method '_buildDayBusinessTiles' isn't defined for the type '_DashboardPageState' - lib\features\dashboard\dashboard_page.dart:341:14 - undefined_method
+warning - Dead code - lib\features\dashboard\dashboard_page.dart:748:3 - dead_code
+   info - The local variable '_buildDayBusinessTiles' starts with an underscore - lib\features\dashboard\dashboard_page.dart:748:10 - no_leading_underscores_for_local_identifiers
+warning - The declaration '_buildDayBusinessTiles' isn't referenced - lib\features\dashboard\dashboard_page.dart:748:10 - unused_element
+  error - Local variable '_buildTile' can't be referenced before it is declared - lib\features\dashboard\dashboard_page.dart:763:18 - referenced_before_declaration
+  error - Undefined name '_subModule' - lib\features\dashboard\dashboard_page.dart:763:104 - undefined_identifier
+  error - Local variable '_buildTile' can't be referenced before it is declared - lib\features\dashboard\dashboard_page.dart:764:18 - referenced_before_declaration
+  error - Undefined name '_subModule' - lib\features\dashboard\dashboard_page.dart:764:101 - undefined_identifier
+  error - Local variable '_buildTile' can't be referenced before it is declared - lib\features\dashboard\dashboard_page.dart:766:18 - referenced_before_declaration
+  error - Local variable '_buildTile' can't be referenced before it is declared - lib\features\dashboard\dashboard_page.dart:770:18 - referenced_before_declaration
+  error - Undefined name '_subModule' - lib\features\dashboard\dashboard_page.dart:770:91 - undefined_identifier
+  error - Local variable '_buildTile' can't be referenced before it is declared - lib\features\dashboard\dashboard_page.dart:771:18 - referenced_before_declaration
+  error - Undefined name '_subModule' - lib\features\dashboard\dashboard_page.dart:771:91 - undefined_identifier
+  error - Local variable '_buildTile' can't be referenced before it is declared - lib\features\dashboard\dashboard_page.dart:772:18 - referenced_before_declaration
+  error - Undefined name '_subModule' - lib\features\dashboard\dashboard_page.dart:772:91 - undefined_identifier
+   info - The local variable '_buildTile' starts with an underscore - lib\features\dashboard\dashboard_page.dart:781:10 - no_leading_underscores_for_local_identifiers
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\dashboard\dashboard_page.dart:794:31 - deprecated_member_use
+warning - Unused import: '../../../../core/theme/app_theme.dart' - lib\features\settings\presentation\screens\settings_master_screen.dart:3:8 - unused_import
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\settings\presentation\screens\settings_master_screen.dart:87:26 - deprecated_member_use
+

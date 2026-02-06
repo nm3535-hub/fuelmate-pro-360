@@ -1,0 +1,12 @@
+Analyzing 2 items...                                            
+
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\dashboard\dashboard_page.dart:294:39 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\dashboard\dashboard_page.dart:508:31 - deprecated_member_use
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\features\dashboard\dashboard_page.dart:571:27 - deprecated_member_use
+  error - Target of URI doesn't exist: '../../../core/providers/theme_provider.dart' - lib\features\settings\presentation\screens\settings_hub_screen.dart:3:8 - uri_does_not_exist
+  error - Undefined name 'themeProvider' - lib\features\settings\presentation\screens\settings_hub_screen.dart:25:33 - undefined_identifier
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\settings\presentation\screens\settings_hub_screen.dart:69:46 - deprecated_member_use
+  error - Undefined name 'themeProvider' - lib\features\settings\presentation\screens\settings_hub_screen.dart:76:29 - undefined_identifier
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\settings\presentation\screens\settings_hub_screen.dart:264:26 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\settings\presentation\screens\settings_hub_screen.dart:295:24 - deprecated_member_use
+

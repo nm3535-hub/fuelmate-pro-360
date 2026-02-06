@@ -1,0 +1,41 @@
+Analyzing fuelmate_pro_360...                                   
+
+warning - Unused import: '../../data/models/user_model.dart' - lib\core\database\database_helper.dart:5:8 - unused_import
+  error - The getter 'isActive' isn't defined for the type 'Map<String, dynamic>' - lib\core\providers\auth_provider.dart:17:30 - undefined_getter
+  error - A value of type 'Map<String, dynamic>' can't be assigned to a variable of type 'UserModel?' - lib\core\providers\auth_provider.dart:18:15 - invalid_assignment
+warning - Unused import: 'package:sqflite_common_ffi/sqflite_ffi.dart' - lib\core\services\backup_service.dart:3:8 - unused_import
+warning - Unused import: '../../../../data/models/fuel_tank_model.dart' - lib\features\day_business\domain\logic\stock_logic.dart:2:8 - unused_import
+warning - The value of the local variable 'startStock' isn't used - lib\features\day_business\domain\logic\stock_logic.dart:23:14 - unused_local_variable
+warning - The value of 'refresh' should be used - lib\features\day_business\presentation\controllers\day_business_controller.dart:37:11 - unused_result
+warning - The value of 'refresh' should be used - lib\features\day_business\presentation\controllers\day_business_controller.dart:73:11 - unused_result
+warning - The value of 'refresh' should be used - lib\features\day_business\presentation\controllers\day_business_controller.dart:86:11 - unused_result
+warning - Unused import: 'day_business_controller.dart' - lib\features\day_business\presentation\controllers\expense_controller.dart:4:8 - unused_import
+warning - Unused import: '../../../master/presentation/controllers/asset_controller.dart' - lib\features\day_business\presentation\controllers\sales_entry_controller.dart:6:8 - unused_import
+warning - Unused import: 'day_business_controller.dart' - lib\features\day_business\presentation\controllers\sales_entry_controller.dart:7:8 - unused_import
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\features\day_business\presentation\screens\credit_sales_screen.dart:60:27 - deprecated_member_use
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\features\day_business\presentation\screens\credit_sales_screen.dart:125:27 - deprecated_member_use
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\features\day_business\presentation\screens\day_entry_screen.dart:94:27 - deprecated_member_use
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\features\day_business\presentation\screens\day_entry_screen.dart:172:27 - deprecated_member_use
+warning - The value of the local variable 'logic' isn't used - lib\features\day_business\presentation\screens\day_settlement_screen.dart:20:9 - unused_local_variable
+warning - Dead code - lib\features\day_business\presentation\screens\day_settlement_screen.dart:23:73 - dead_code
+warning - The left operand can't be null, so the right operand is never executed - lib\features\day_business\presentation\screens\day_settlement_screen.dart:23:76 - dead_null_aware_expression
+  error - Undefined name 'currentShiftProvider' - lib\features\day_business\presentation\screens\expenses_screen.dart:27:34 - undefined_identifier
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\features\day_business\presentation\screens\expenses_screen.dart:55:25 - deprecated_member_use
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\features\day_business\presentation\screens\expenses_screen.dart:82:27 - deprecated_member_use
+warning - The value of 'refresh' should be used - lib\features\master\presentation\controllers\asset_controller.dart:40:11 - unused_result
+warning - The value of 'refresh' should be used - lib\features\master\presentation\controllers\asset_controller.dart:62:11 - unused_result
+warning - The value of 'refresh' should be used - lib\features\master\presentation\controllers\employee_controller.dart:31:11 - unused_result
+warning - The value of 'refresh' should be used - lib\features\master\presentation\controllers\party_controller.dart:35:11 - unused_result
+warning - The value of 'refresh' should be used - lib\features\master\presentation\controllers\product_controller.dart:37:11 - unused_result
+warning - The value of 'refresh' should be used - lib\features\master\presentation\controllers\product_controller.dart:49:11 - unused_result
+warning - Unused import: '../../../../data/models/employee_model.dart' - lib\features\master\presentation\screens\employee_master_screen.dart:3:8 - unused_import
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\features\master\presentation\screens\employee_master_screen.dart:96:15 - deprecated_member_use
+warning - Unused import: '../../../../data/models/party_model.dart' - lib\features\master\presentation\screens\party_master_screen.dart:3:8 - unused_import
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\features\master\presentation\screens\party_master_screen.dart:111:17 - deprecated_member_use
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\features\master\presentation\screens\product_master_screen.dart:124:15 - deprecated_member_use
+warning - Unused import: 'dart:io' - lib\features\reports\domain\daily_report_generator.dart:1:8 - unused_import
+warning - Unused import: 'package:path_provider/path_provider.dart' - lib\features\reports\domain\daily_report_generator.dart:5:8 - unused_import
+   info - 'Table.fromTextArray' is deprecated and shouldn't be used. Use TableHelper.fromTextArray() instead - lib\features\reports\domain\daily_report_generator.dart:44:15 - deprecated_member_use
+warning - Unused import: 'dart:io' - lib\features\settings\presentation\screens\backup_screen.dart:1:8 - unused_import
+warning - Unused import: 'package:permission_handler/permission_handler.dart' - lib\features\settings\presentation\screens\backup_screen.dart:4:8 - unused_import
+

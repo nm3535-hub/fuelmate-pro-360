@@ -1,0 +1,31 @@
+Analyzing 4 items...                                            
+
+warning - Unused import: 'package:intl/intl.dart' - lib\features\dashboard\dashboard_page.dart:3:8 - unused_import
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\dashboard\dashboard_page.dart:270:39 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\dashboard\dashboard_page.dart:489:31 - deprecated_member_use
+warning - Unused import: '../../../../data/models/product_model.dart' - lib\features\day_business\data\sales_repository.dart:5:8 - unused_import
+  error - Target of URI doesn't exist: '../data/sales_repository.dart' - lib\features\day_business\presentation\controllers\sales_controller.dart:7:8 - uri_does_not_exist
+  error - Undefined name 'salesRepositoryProvider' - lib\features\day_business\presentation\controllers\sales_controller.dart:12:35 - undefined_identifier
+  error - Undefined name 'salesRepositoryProvider' - lib\features\day_business\presentation\controllers\sales_controller.dart:16:19 - undefined_identifier
+  error - Undefined name 'salesRepositoryProvider' - lib\features\day_business\presentation\controllers\sales_controller.dart:20:19 - undefined_identifier
+  error - Undefined class 'SalesRepository' - lib\features\day_business\presentation\controllers\sales_controller.dart:26:9 - undefined_class
+  error - The method 'FuelSaleDTO' isn't defined for the type 'SalesController' - lib\features\day_business\presentation\controllers\sales_controller.dart:49:20 - undefined_method
+  error - The method 'LubeSaleDTO' isn't defined for the type 'SalesController' - lib\features\day_business\presentation\controllers\sales_controller.dart:78:20 - undefined_method
+  error - The method 'StockEntryDTO' isn't defined for the type 'SalesController' - lib\features\day_business\presentation\controllers\sales_controller.dart:107:21 - undefined_method
+  error - Target of URI doesn't exist: '../../../../master/data/master_repository.dart' - lib\features\day_business\presentation\widgets\fuel_sale_widget.dart:8:8 - uri_does_not_exist
+warning - The value of the field '_selectedDsm' isn't used - lib\features\day_business\presentation\widgets\fuel_sale_widget.dart:25:24 - unused_field
+warning - The value of the local variable 'attendantsAsync' isn't used - lib\features\day_business\presentation\widgets\fuel_sale_widget.dart:64:11 - unused_local_variable
+  error - Undefined name 'employeeListProvider' - lib\features\day_business\presentation\widgets\fuel_sale_widget.dart:64:39 - undefined_identifier
+  error - The argument type 'DateTime' can't be assigned to the parameter type 'String'.  - lib\features\day_business\presentation\widgets\fuel_sale_widget.dart:89:74 - argument_type_not_assignable
+  error - Undefined name 'masterRepositoryProvider' - lib\features\day_business\presentation\widgets\fuel_sale_widget.dart:105:36 - undefined_identifier
+warning - The value of the local variable 'closingText' isn't used - lib\features\day_business\presentation\widgets\fuel_sale_widget.dart:136:11 - unused_local_variable
+   info - The private field _rate could be 'final' - lib\features\day_business\presentation\widgets\fuel_sale_widget.dart:192:10 - prefer_final_fields
+warning - The value of the field '_rate' isn't used - lib\features\day_business\presentation\widgets\fuel_sale_widget.dart:192:10 - unused_field
+   info - The private field _isLoadingRate could be 'final' - lib\features\day_business\presentation\widgets\fuel_sale_widget.dart:193:8 - prefer_final_fields
+warning - The value of the field '_isLoadingRate' isn't used - lib\features\day_business\presentation\widgets\fuel_sale_widget.dart:193:8 - unused_field
+  error - The getter 'currentPrice' isn't defined for the type 'Object' - lib\features\day_business\presentation\widgets\fuel_sale_widget.dart:238:36 - undefined_getter
+  error - The getter 'name' isn't defined for the type 'Object' - lib\features\day_business\presentation\widgets\fuel_sale_widget.dart:257:49 - undefined_getter
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\features\day_business\presentation\widgets\fuel_sale_widget.dart:296:30 - deprecated_member_use
+  error - The name 'ProductModel' isn't a type, so it can't be used as a type argument - lib\features\day_business\presentation\widgets\fuel_sale_widget.dart:365:51 - non_type_as_type_argument
+  error - Undefined name 'masterRepositoryProvider' - lib\features\day_business\presentation\widgets\fuel_sale_widget.dart:366:19 - undefined_identifier
+

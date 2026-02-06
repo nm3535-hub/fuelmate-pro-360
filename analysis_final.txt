@@ -1,0 +1,32 @@
+Analyzing day_business...                                       
+
+warning - Unused import: '../../../../data/models/product_model.dart' - lib\features\day_business\data\sales_repository.dart:5:8 - unused_import
+warning - Unused import: 'package:sqflite_common_ffi/sqflite_ffi.dart' - lib\features\day_business\data\services\dip_density_service.dart:1:8 - unused_import
+warning - The value of 'refresh' should be used - lib\features\day_business\presentation\controllers\day_business_controller.dart:109:11 - unused_result
+warning - Unused import: '../../../../data/models/fuel_tank_model.dart' - lib\features\day_business\presentation\controllers\dip_density_controller.dart:4:8 - unused_import
+warning - Unused import: '../../../../data/models/product_model.dart' - lib\features\day_business\presentation\controllers\sales_controller.dart:3:8 - unused_import
+warning - The value of the field '_selectedEmployee' isn't used - lib\features\day_business\presentation\screens\counter_sales_screen.dart:21:18 - unused_field
+warning - The operand must be 'null', so the condition is always 'true' - lib\features\day_business\presentation\screens\day_entry_screen.dart:58:14 - unnecessary_null_comparison
+warning - The value of the local variable 'logic' isn't used - lib\features\day_business\presentation\screens\day_settlement_screen.dart:20:9 - unused_local_variable
+warning - Dead code - lib\features\day_business\presentation\screens\day_settlement_screen.dart:23:73 - dead_code
+warning - The left operand can't be null, so the right operand is never executed - lib\features\day_business\presentation\screens\day_settlement_screen.dart:23:76 - dead_null_aware_expression
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\day_business\presentation\screens\dip_density\density_register_screen.dart:63:71 - deprecated_member_use
+warning - Unused import: '../../../../../core/providers/core_providers.dart' - lib\features\day_business\presentation\screens\dip_density\dip_density_screen.dart:3:8 - unused_import
+  error - The property 'value' can't be unconditionally accessed because the receiver can be 'null' - lib\features\day_business\presentation\screens\dip_density\dip_density_screen.dart:18:42 - unchecked_use_of_nullable_value
+   info - 'MaterialStateProperty' is deprecated and shouldn't be used. Use WidgetStateProperty instead. Moved to the Widgets layer to make code available outside of Material. This feature was deprecated after v3.19.0-0.3.pre - lib\features\day_business\presentation\screens\dip_density\dip_density_screen.dart:79:40 - deprecated_member_use
+   info - 'dataRowHeight' is deprecated and shouldn't be used. Migrate to use dataRowMinHeight and dataRowMaxHeight instead. This feature was deprecated after v3.7.0-5.0.pre - lib\features\day_business\presentation\screens\dip_density\dip_density_screen.dart:81:23 - deprecated_member_use
+   info - 'MaterialStateProperty' is deprecated and shouldn't be used. Use WidgetStateProperty instead. Moved to the Widgets layer to make code available outside of Material. This feature was deprecated after v3.19.0-0.3.pre - lib\features\day_business\presentation\screens\dip_density\dip_density_screen.dart:95:34 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\day_business\presentation\screens\dip_density\dip_density_screen.dart:96:64 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\day_business\presentation\screens\dip_density\dip_density_screen.dart:113:78 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\day_business\presentation\screens\dip_density\dip_density_screen.dart:115:97 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\day_business\presentation\screens\dip_density\dip_density_screen.dart:164:51 - deprecated_member_use
+   info - Don't use 'BuildContext's across async gaps - lib\features\day_business\presentation\screens\dip_density\dip_density_screen.dart:181:48 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\features\day_business\presentation\screens\dip_density\dip_density_screen.dart:185:49 - use_build_context_synchronously
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\day_business\presentation\screens\fuel_sale_grid_page.dart:89:76 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\day_business\presentation\screens\fuel_sale_grid_page.dart:131:46 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\day_business\presentation\screens\fuel_sale_grid_page.dart:131:136 - deprecated_member_use
+   info - Don't use 'BuildContext's across async gaps - lib\features\day_business\presentation\screens\fuel_sale_grid_page.dart:169:28 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\features\day_business\presentation\screens\fuel_sale_grid_page.dart:171:28 - use_build_context_synchronously
+warning - The value of the local variable 'products' isn't used - lib\features\day_business\presentation\screens\shift_opening_screen.dart:36:13 - unused_local_variable
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\features\day_business\presentation\widgets\fuel_sale_widget.dart:254:30 - deprecated_member_use
+

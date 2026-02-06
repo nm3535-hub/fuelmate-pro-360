@@ -1,0 +1,9 @@
+Analyzing 4 items...                                            
+
+warning - Unused import: 'package:intl/intl.dart' - lib\features\dashboard\dashboard_page.dart:3:8 - unused_import
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\dashboard\dashboard_page.dart:270:39 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\dashboard\dashboard_page.dart:489:31 - deprecated_member_use
+warning - Unused import: '../../../../data/models/product_model.dart' - lib\features\day_business\data\sales_repository.dart:5:8 - unused_import
+warning - Unused import: '../../../../data/models/product_model.dart' - lib\features\day_business\presentation\controllers\sales_controller.dart:3:8 - unused_import
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\features\day_business\presentation\widgets\fuel_sale_widget.dart:254:30 - deprecated_member_use
+

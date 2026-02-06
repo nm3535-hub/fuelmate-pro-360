@@ -1,0 +1,86 @@
+Analyzing fuelmate_pro_360...                                   
+
+warning - Unused import: 'dart:typed_data' - lib\core\services\license_service.dart:3:8 - unused_import
+warning - Unused import: 'package:pointycastle/export.dart' - lib\core\services\license_service.dart:4:8 - unused_import
+warning - Unused import: 'package:flutter/services.dart' - lib\core\services\license_service.dart:5:8 - unused_import
+warning - The value of the field '_publicKeyPem' isn't used - lib\core\services\license_service.dart:25:23 - unused_field
+warning - Unused import: 'package:flutter/foundation.dart' - lib\core\services\machine_id_service.dart:5:8 - unused_import
+warning - Unused import: 'package:path_provider/path_provider.dart' - lib\core\services\machine_id_service.dart:6:8 - unused_import
+warning - The value of the field '_context' isn't used - lib\core\theme\app_theme.dart:24:24 - unused_field
+   info - 'background' is deprecated and shouldn't be used. Use surface instead. This feature was deprecated after v3.18.0-0.1.pre - lib\core\theme\app_theme.dart:39:9 - deprecated_member_use
+   info - 'background' is deprecated and shouldn't be used. Use surface instead. This feature was deprecated after v3.18.0-0.1.pre - lib\core\theme\app_theme.dart:93:9 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\core\theme\app_theme.dart:117:33 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\core\theme\app_theme.dart:120:54 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\core\theme\app_theme.dart:124:54 - deprecated_member_use
+warning - Unused import: 'dart:convert' - lib\data\models\invoice_model.dart:1:8 - unused_import
+  error - Expected to find '}' - lib\data\repositories\alert_repository.dart:326:1 - expected_token
+warning - Unused import: '../../../../core/services/machine_id_service.dart' - lib\features\auth\presentation\screens\activation_screen.dart:7:8 - unused_import
+   info - The private field _date could be 'final' - lib\features\billing\presentation\screens\billing_entry_screen.dart:19:12 - prefer_final_fields
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\features\billing\presentation\screens\billing_entry_screen.dart:97:17 - deprecated_member_use
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\features\billing\presentation\screens\billing_entry_screen.dart:108:21 - deprecated_member_use
+  error - Target of URI doesn't exist: '../../invoicing/presentation/screens/invoice_generation_screen.dart' - lib\features\dashboard\dashboard_page.dart:17:8 - uri_does_not_exist
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\dashboard\dashboard_page.dart:67:62 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\dashboard\dashboard_page.dart:69:42 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\dashboard\dashboard_page.dart:145:40 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\dashboard\dashboard_page.dart:235:61 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\dashboard\dashboard_page.dart:250:53 - deprecated_member_use
+  error - The name 'InvoiceGenerationScreen' isn't a class - lib\features\dashboard\dashboard_page.dart:304:59 - creation_with_non_type
+warning - This default clause is covered by the previous cases - lib\features\dashboard\presentation\widgets\alert_drawer.dart:116:7 - unreachable_switch_default
+warning - Unused import: 'dart:math' - lib\features\dashboard\presentation\widgets\dashboard_widgets.dart:6:8 - unused_import
+   info - Statements in an if should be enclosed in a block - lib\features\dashboard\presentation\widgets\dashboard_widgets.dart:41:49 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block - lib\features\dashboard\presentation\widgets\dashboard_widgets.dart:42:54 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block - lib\features\dashboard\presentation\widgets\dashboard_widgets.dart:43:10 - curly_braces_in_flow_control_structures
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\dashboard\presentation\widgets\dashboard_widgets.dart:52:51 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\dashboard\presentation\widgets\dashboard_widgets.dart:75:41 - deprecated_member_use
+   info - Unnecessary use of string interpolation - lib\features\dashboard\presentation\widgets\dashboard_widgets.dart:146:16 - unnecessary_string_interpolations
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\dashboard\presentation\widgets\dashboard_widgets.dart:231:82 - deprecated_member_use
+warning - The value of 'refresh' should be used - lib\features\day_business\presentation\controllers\day_business_controller.dart:86:11 - unused_result
+warning - Unused import: '../../../../data/models/daily_shift_model.dart' - lib\features\day_business\presentation\controllers\fuel_sale_grid_controller.dart:10:8 - unused_import
+warning - Unused import: '../../../master/data/master_repository.dart' - lib\features\day_business\presentation\controllers\fuel_sale_grid_controller.dart:11:8 - unused_import
+warning - Unused import: '../../../../data/repositories/nozzle_reading_repository.dart' - lib\features\day_business\presentation\controllers\fuel_sale_grid_controller.dart:13:8 - unused_import
+warning - Unused import: '../../data/day_business_repository.dart' - lib\features\day_business\presentation\controllers\fuel_sale_grid_controller.dart:14:8 - unused_import
+warning - The value of the field '_selectedEmployee' isn't used - lib\features\day_business\presentation\screens\counter_sales_screen.dart:21:18 - unused_field
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\features\day_business\presentation\screens\credit_sales_screen.dart:60:27 - deprecated_member_use
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\features\day_business\presentation\screens\credit_sales_screen.dart:125:27 - deprecated_member_use
+warning - Unused import: '../../../master/presentation/controllers/product_controller.dart' - lib\features\day_business\presentation\screens\day_entry_screen.dart:6:8 - unused_import
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\features\day_business\presentation\screens\day_entry_screen.dart:90:31 - deprecated_member_use
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\features\day_business\presentation\screens\day_entry_screen.dart:112:31 - deprecated_member_use
+warning - The value of the local variable 'logic' isn't used - lib\features\day_business\presentation\screens\day_settlement_screen.dart:20:9 - unused_local_variable
+warning - Dead code - lib\features\day_business\presentation\screens\day_settlement_screen.dart:23:73 - dead_code
+warning - The left operand can't be null, so the right operand is never executed - lib\features\day_business\presentation\screens\day_settlement_screen.dart:23:76 - dead_null_aware_expression
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\features\day_business\presentation\screens\expenses_screen.dart:56:25 - deprecated_member_use
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\features\day_business\presentation\screens\expenses_screen.dart:83:27 - deprecated_member_use
+   info - 'MaterialStateProperty' is deprecated and shouldn't be used. Use WidgetStateProperty instead. Moved to the Widgets layer to make code available outside of Material. This feature was deprecated after v3.19.0-0.3.pre - lib\features\day_business\presentation\screens\fuel_sale_grid_page.dart:89:30 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\day_business\presentation\screens\fuel_sale_grid_page.dart:89:78 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\day_business\presentation\screens\fuel_sale_grid_page.dart:131:46 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\day_business\presentation\screens\fuel_sale_grid_page.dart:131:136 - deprecated_member_use
+   info - Don't use 'BuildContext's across async gaps - lib\features\day_business\presentation\screens\fuel_sale_grid_page.dart:169:28 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\features\day_business\presentation\screens\fuel_sale_grid_page.dart:171:28 - use_build_context_synchronously
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\features\day_business\presentation\screens\payment_entry_screen.dart:36:19 - deprecated_member_use
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\features\day_business\presentation\screens\payment_entry_screen.dart:49:17 - deprecated_member_use
+warning - The value of the field '_searchQuery' isn't used - lib\features\help\presentation\user_guide_screen.dart:13:10 - unused_field
+warning - Unused import: 'package:sqflite_common_ffi/sqflite_ffi.dart' - lib\features\invoicing\data\invoice_repository.dart:1:8 - unused_import
+warning - Unused import: '../../../../data/models/party_model.dart' - lib\features\invoicing\presentation\screens\invoice_generation_screen.dart:5:8 - unused_import
+warning - Unused import: '../../../../core/database/database_helper.dart' - lib\features\invoicing\presentation\screens\invoice_generation_screen.dart:6:8 - unused_import
+   info - The private field _date could be 'final' - lib\features\invoicing\presentation\screens\invoice_generation_screen.dart:28:12 - prefer_final_fields
+   info - The private field _items could be 'final' - lib\features\invoicing\presentation\screens\invoice_generation_screen.dart:31:26 - prefer_final_fields
+   info - Statements in an if should be enclosed in a block - lib\features\invoicing\presentation\screens\invoice_generation_screen.dart:243:45 - curly_braces_in_flow_control_structures
+warning - Unused import: 'dart:io' - lib\features\invoicing\services\pdf_invoice_service.dart:1:8 - unused_import
+warning - Unused import: 'package:flutter/services.dart' - lib\features\invoicing\services\pdf_invoice_service.dart:2:8 - unused_import
+   info - Unnecessary use of string interpolation - lib\features\invoicing\services\pdf_invoice_service.dart:166:17 - unnecessary_string_interpolations
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\license\presentation\widgets\trial_banner_widget.dart:51:36 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\master\presentation\screens\asset_master_screen.dart:194:84 - deprecated_member_use
+  error - Undefined name 'masterRepositoryProvider' - lib\features\master\presentation\screens\asset_master_screen.dart:243:43 - undefined_identifier
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\features\master\presentation\screens\employee_master_screen.dart:95:15 - deprecated_member_use
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\features\master\presentation\screens\party_master_screen.dart:110:17 - deprecated_member_use
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\features\master\presentation\screens\product_master_screen.dart:124:15 - deprecated_member_use
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\features\purchase\presentation\screens\purchase_entry_screen.dart:109:23 - deprecated_member_use
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\features\purchase\presentation\screens\purchase_entry_screen.dart:125:19 - deprecated_member_use
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\features\purchase\presentation\screens\purchase_entry_screen.dart:143:21 - deprecated_member_use
+   info - 'Table.fromTextArray' is deprecated and shouldn't be used. Use TableHelper.fromTextArray() instead - lib\features\reports\domain\daily_report_generator.dart:55:15 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\reports\presentation\screens\reports_dashboard.dart:53:44 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\reports\presentation\screens\reports_dashboard.dart:55:49 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\reports\presentation\screens\reports_dashboard.dart:62:54 - deprecated_member_use
+warning - The value of the local variable 'productsAsync' isn't used - lib\features\reports\presentation\screens\stock_report_screen.dart:12:11 - unused_local_variable
+warning - Unused import: 'core/providers/core_providers.dart' - lib\main.dart:5:8 - unused_import
+
